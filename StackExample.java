@@ -58,7 +58,7 @@ public static void main(String[] args) {
     System.out.println("Press 2--> Pop:");
     System.out.println("Press 3--> Peek");
     System.out.println("Press 4--> Display Values");
-    System.out.println("Press 5--> Exit");
+    System.out.println("Press 5--> Exit No More Operations");
      options=sc.nextInt();
     switch(options){
         case 1->{
